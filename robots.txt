@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Block common build and system folders
+Disallow: /node_modules/
+Disallow: /public/
+Disallow: /src/
+Disallow: /.git/
+Disallow: /.vscode/
+

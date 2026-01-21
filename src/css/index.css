@@ -3,7 +3,7 @@
 @font-face {
   font-family: 'Rubik';
   src: url('/fonts/Rubik.woff2') format('woff2'),
-       url('/fonts/Rubik.ttf') format('truetype');
+    url('/fonts/Rubik.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -12,7 +12,7 @@
 @font-face {
   font-family: 'Rubik';
   src: url('/fonts/Rubik-italic.woff2') format('woff2'),
-       url('/fonts/Rubik-italic.ttf') format('truetype');
+    url('/fonts/Rubik-italic.ttf') format('truetype');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -21,23 +21,75 @@
 @font-face {
   font-family: 'Tiny5';
   src: url('/fonts/Tiny5.woff2') format('woff2'),
-       url('/fonts/Tiny5.ttf') format('truetype');
+    url('/fonts/Tiny5.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
 
 /* Headings use the primary heading font (Tiny5) */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: 'Tiny5', sans-serif;
   margin: 0;
   text-transform: uppercase;
 }
 
-p, div, span, a, li, button, input, textarea, small, label, option, select, td, th{
+p,
+div,
+span,
+a,
+li,
+button,
+input,
+textarea,
+small,
+label,
+option,
+select,
+td,
+th {
   font-family: 'Rubik', sans-serif;
 }
 
-NavLink, a {
+.nav-con {
+  background: #ffffff;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(11, 10, 41, 0.75) 60%, rgba(11, 10, 41, 1) 100%);
+}
+
+.navlink {
   text-decoration: none;
+  color: #2ad2c9;
+  padding: 1.5rem;
+  transition: color .18s ease, opacity .18s ease;
+}
+
+.navlink:hover {
+  color: white;
+}
+
+/* Active link styling using aria-current provided by NavLink */
+.navlink[aria-current="page"] {
+  background-color: #2ad2c9;
+  color: #221551;
+  position: relative;
+}
+
+/* Make hover and focus also show indicator for keyboard users */
+.navlink:focus::after,
+.navlink:hover::after {
+  opacity: 1;
+}
+
+.hn {
+  font-size: 1.5rem;
+}
+
+
+footer {
+  background-color: #0b0a29;
 }
