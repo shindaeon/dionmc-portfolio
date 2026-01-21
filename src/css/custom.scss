@@ -1,0 +1,53 @@
+@use "sass:map";
+$primary-shades: (
+  "50": #ededf8,
+  "100": #dbdbf1,
+  "200": #b5b5e3,
+  "300": #9392d6,
+  "400": #6f6dc5,
+  "500": #4f4cb1,
+  "600": #3d3999,
+  "700": #2f2c7a,
+  "800": #1f1e58,
+  "900": #13123c,
+  "950": #0b0a29
+);
+
+$secondary-shades: (
+  "50": #e4fffc,
+  "100": #b4fef8,
+  "200": #42fef3,
+  "300": #31efe5,
+  "400": #2de0d6,
+  "500": #2ad2c9,
+  "600": #1ea49d,
+  "700": #147a74,
+  "800": #0a524e,
+  "900": #032b29,
+  "950": #011b1a
+);
+
+$dark: #221551;
+$light: #E5E1E6;
+$primary: map.get($primary-shades, "500");
+$secondary: map.get($secondary-shades, "500");
+
+//custom button
+$btn-border-radius: 0rem;
+$btn-link-color: $secondary;
+$primary2: map.get($primary-shades, "300");
+$primary2-hv: map.get($primary-shades, "200");
+$btn-outline-primary-color: $primary2; 
+$btn-outline-primary-border: $primary2; 
+$btn-outline-primary-hover-bg: $primary2-hv; 
+$btn-outline-primary-hover-color: $light; 
+$btn-outline-primary-hover-border: $primary2-hv;
+
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$border-radius-xl: 0;
+$border-radius-xxl: 0;
+$border-radius-pill: 0;
+
+@import "../../node_modules/bootstrap/scss/bootstrap.scss";

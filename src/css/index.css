@@ -1,0 +1,43 @@
+@import '@hackernoon/pixel-icon-library/fonts/iconfont.css';
+
+@font-face {
+  font-family: 'Rubik';
+  src: url('/fonts/Rubik.woff2') format('woff2'),
+       url('/fonts/Rubik.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Rubik';
+  src: url('/fonts/Rubik-italic.woff2') format('woff2'),
+       url('/fonts/Rubik-italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tiny5';
+  src: url('/fonts/Tiny5.woff2') format('woff2'),
+       url('/fonts/Tiny5.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Headings use the primary heading font (Tiny5) */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Tiny5', sans-serif;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+p, div, span, a, li, button, input, textarea, small, label, option, select, td, th{
+  font-family: 'Rubik', sans-serif;
+}
+
+NavLink, a {
+  text-decoration: none;
+}
