@@ -14,12 +14,27 @@ function Card(props) {
         <p className="text-light text-truncate" style={{ width: "98%" }}>
           {props.description}
         </p>
-        <button className="btn btn-primary" data-bs-toggle="offcanvas" data-bs-target={`#${props.offID}`} aria-controls={props.offID}>
+        <button
+          className="btn btn-primary"
+          data-bs-toggle="offcanvas"
+          data-bs-target={`#${props.offID}`}
+          aria-controls={props.offID}
+        >
           <i className="hn hn-eye-solid me-2"></i>View
         </button>
       </div>
-      <Offcanvas offID={props.offID} ariaLabelID={`${props.offID}Label`} title={props.title}>
-        <p>Canvas</p>
+      <Offcanvas
+        offID={props.offID}
+        ariaLabelID={`${props.offID}Label`}
+        title={props.title}
+        imgAlt="Offcanvas Image"
+        imgSrc="https://picsum.photos/600/300"
+        year="2024"
+        description={props.description}
+        stack={["HTML", "CSS", "JavaScript"]}
+        link="https://example.com/app"
+        repo="https://github.com/example/repo"
+      >
       </Offcanvas>
     </>
   );

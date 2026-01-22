@@ -25,12 +25,6 @@ function Home() {
         <h3 className="text-secondary"><i className="hn hn-grid-solid me-2"></i>Featured Works</h3>
         <Card title="Hello" description="This is a description" offID="offcanvasExample" ariaLabelID="offcanvasExampleLabel" />
       </section>
-
-      {/*  Works */}
-      <section className="row p-1 mb-4 pb-4">
-        <h3 className="text-secondary"><i className="hn hn-grid-solid me-2"></i>Featured Works</h3>
-        <Card title="Hello" description="This is a description" offID="offcanvasExample" ariaLabelID="offcanvasExampleLabel" />
-      </section>
     </>
   );
 }

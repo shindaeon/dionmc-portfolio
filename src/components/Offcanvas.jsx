@@ -1,16 +1,50 @@
-export default function Offcanvas(props) {
+import Pills from "./Pills";
+
+export default function Offcanvas({
+  stack,
+  link,
+  repo,
+  offID,
+  ariaLabelID,
+  title,
+  year,
+  description,
+  imgSrc,
+  imgAlt,
+}) {
+  const techStack = stack ? (
+    <div className="d-block mt-3">
+      <h5 className="text-secondary">Tech Stack:</h5>
+      {stack.map((tech, index) => (
+        <Pills key={index} data={tech} />
+      ))}
+    </div>
+  ) : null;
+
+  const renderLink = link ? (
+    <a href={link} className="btn btn-secondary" target="_blank">
+      <i className="hn hn-external-link-solid me-2"></i>Go to App
+    </a>
+  ) : null;
+
+  const renderRepo = repo ? (
+    <a href={repo} className="btn btn-light" target="_blank">
+      <i className="hn hn-github me-2"></i>Repository
+    </a>
+  ) : null;
+
   return (
     <>
       <div
-        class="offcanvas offcanvas-start bg-dark"
+        className="offcanvas offcanvas-start bg-dark"
         tabindex="-1"
-        id={props.offID}
-        aria-labelledby={props.ariaLabelID}
+        id={offID}
+        aria-labelledby={ariaLabelID}
       >
         <div class="offcanvas-header text-secondary">
-          <h4 class="offcanvas-title" id={props.ariaLabelID}>
-            {props.title}
-          </h4>
+          <h2 class="offcanvas-title" id={ariaLabelID}>
+            {title}
+          </h2>
           <button
             type="button"
             class="btn-close btn-close-white"
@@ -18,7 +52,28 @@ export default function Offcanvas(props) {
             aria-label="Close"
           ></button>
         </div>
-        <div class="offcanvas-body text-light">{props.children}</div>
+        <div className="offcanvas-body text-light d-flex  flex-column justify-content-between">
+          <section className="d-block mb-2">
+            <span>
+              <i className="hn hn-clock-solid me-2 fs-6"></i>
+              {year}
+            </span>
+            <br />
+            <span>
+              <i className="hn hn-align-left-solid me-2 fs-6"></i>
+              {description}
+            </span>
+            <br />
+            <img src={imgSrc} alt={imgAlt} className="img-fluid my-2" />
+            {techStack}
+          </section>
+          <section className="d-block">
+            <div className="d-grid gap-2 mt-3">
+              {renderLink}
+              {renderRepo}
+            </div>
+          </section>
+        </div>
       </div>
     </>
   );
