@@ -27,6 +27,11 @@
   font-display: swap;
 }
 
+.hn {
+  vertical-align: middle;
+  font-size: 1.5rem;
+}
+
 /* Headings use the primary heading font (Tiny5) */
 h1,
 h2,

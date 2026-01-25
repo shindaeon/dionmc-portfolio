@@ -1,7 +1,49 @@
 import { NavLink } from "react-router-dom";
 import Card from "../components/Card.jsx";
+import worksData from "../data/works.json";
+import { email, github, linkedin } from "../data/contactinfo.json";
+import Pills from "../components/Pills.jsx";
 function Home() {
-  const count = 3;
+  const techSkills = worksData.map((work) => work.stack).flat();
+  const uniqueSkills = [...new Set(techSkills)];
+  const skillPills = uniqueSkills.map((skill, index) => (
+    <Pills key={index} data={skill} />
+  ));
+
+  const featuredWorks = worksData
+    .filter((work) => work.featured)
+    .map((work, index) => (
+      <div key={index} className="col-12 col-sm-6 col-md-4 px-2 d-flex flex-column">
+        <Card
+          title={work.title}
+          description={work.description}
+          offID={work.id}
+          year={work.year}
+          imgSrc={`https://picsum.photos/300/200?random=${work.id}`}
+          imgAlt={work.imgAlt}
+          stack={work.stack}
+          link={work.link}
+          repo={work.repo}
+        />
+      </div>
+    ));
+
+  const contactButton = ({ iconClass, text, href, btnColorClass }) => {
+    return (
+      <div className="col d-flex flex-column">
+        <a
+          href={href}
+          target="_blank"
+          className={`btn ${btnColorClass} btn-lg mx-2 mb-1`}
+          rel="noopener noreferrer"
+        >
+          <i className={`hn ${iconClass} me-2 mb-2`}></i>
+          {text}
+        </a>
+      </div>
+    );
+  };
+
   return (
     <>
       <header className="mb-4 justify-content-center text-center d-flex flex-column align-items-center pt-4">
@@ -12,7 +54,11 @@ function Home() {
           width={200}
         />
         <h1 className="mb-3 text-secondary">Dion Mark N. Corales</h1>
-        <p className="lead mb-4">Web Developer & Web Designer<br/>based in Nueva Vizcaya, Philippines</p>
+        <p className="lead mb-4">
+          Web Developer & Web Designer
+          <br />
+          based in Nueva Vizcaya, Philippines
+        </p>
         <NavLink to="/about">
           <button className="btn btn-secondary btn-lg">
             <i className="hn hn-info-circle-solid me-2"></i>More Info
@@ -20,10 +66,51 @@ function Home() {
         </NavLink>
       </header>
 
+      {/* Skills */}
+      <section className="row p-1 mb-4">
+        <h3 className="text-secondary">
+          <i className="hn hn-code-block-solid me-2"></i>Skills & Technologies
+        </h3>
+        <div className="col-12 d-flex flex-wrap gap-1">{skillPills}</div>
+      </section>
+
       {/* Featured Works */}
       <section className="row p-1 mb-4">
-        <h3 className="text-secondary"><i className="hn hn-grid-solid me-2"></i>Featured Works</h3>
-        <Card title="Hello" description="This is a description" offID="offcanvasExample" ariaLabelID="offcanvasExampleLabel" />
+        <h3 className="text-secondary">
+          <i className="hn hn-grid-solid me-2"></i>Featured Works
+        </h3>
+        {featuredWorks}
+      </section>
+
+      {/* Contact Me */}
+      <section className="row p-1 mb-4">
+        <h3 className="text-secondary mb-3">
+          <i className="hn hn-comments-solid me-2"></i>Get in Touch
+        </h3>
+        <p className="mb-3">
+          I'm currently open to new opportunities and collaborations. Feel free
+          to reach out to me via email or through my social media channels.
+        </p>
+        <div className="row">
+          {contactButton({
+            iconClass: "hn-envelope-solid",
+            text: "Email Me",
+            href: `mailto:${email}`,
+            btnColorClass: "btn-secondary",
+          })}
+          {contactButton({
+            iconClass: "hn-github",
+            text: "GitHub",
+            href: github,
+            btnColorClass: "btn-primary",
+          })}
+          {contactButton({
+            iconClass: "hn-linkedin",
+            text: "LinkedIn",
+            href: linkedin,
+            btnColorClass: "btn-light",
+          })}
+        </div>
       </section>
     </>
   );
