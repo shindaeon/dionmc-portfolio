@@ -1,5 +1,5 @@
 [
-            {
+      {
             "id": "p0",
             "featured": false,
             "title": "Portfolio Website (this)",
@@ -9,7 +9,8 @@
                   "Bootstrap",
                   "CSS/SCSS",
                   "Vite",
-                  "JavaScript"
+                  "JavaScript",
+                  "Cloudflare Pages"
             ],
             "link": "https://portfolio-dionmc.pages.dev/",
             "repo": null,
@@ -28,7 +29,9 @@
                   "CSS/SCSS",
                   "MySQL",
                   "Apache",
-                  "Linux"
+                  "Linux",
+                  "Digital Ocean",
+                  "Cloudflare"
             ],
             "link": "https://safts.app/",
             "repo": null,
@@ -45,7 +48,8 @@
                   "CSS",
                   "HTML",
                   "Vite",
-                  "Bootstrap"
+                  "Bootstrap",
+                  "Cloudflare Pages"
             ],
             "link": "https://artbymark.pages.dev/",
             "repo": "https://github.com/",

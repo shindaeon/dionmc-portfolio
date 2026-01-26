@@ -13,7 +13,10 @@ function Home() {
   const featuredWorks = worksData
     .filter((work) => work.featured)
     .map((work, index) => (
-      <div key={index} className="col-12 col-sm-6 col-md-4 px-2 d-flex flex-column">
+      <div
+        key={index}
+        className="col-12 col-sm-6 col-md-4 px-2 d-flex flex-column"
+      >
         <Card
           title={work.title}
           description={work.description}
@@ -91,7 +94,7 @@ function Home() {
           I'm currently open to new opportunities and collaborations. Feel free
           to reach out to me via email or through my social media channels.
         </p>
-        <div className="row">
+        <div className="d-flex justify-content-center">
           {contactButton({
             iconClass: "hn-envelope-solid",
             text: "Email Me",

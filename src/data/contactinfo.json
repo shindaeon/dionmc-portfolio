@@ -1,15 +1,42 @@
 {
-      "name": "Dion Mark Navajero Corales",
+      "name": "Dion Mark N. Corales",
       "openToWork": true,
+      "resume": null,
       "bday": "12-10-2003",
       "email": "dmcorales.prsn@gmail.com",
-      "phone": "+63 927 123 4567",
       "location": "Nueva Vizcaya, Philippines",
+      "basedin": "Nueva Vizcaya, Philippines",
       "linkedin": "https://www.linkedin.com/in/dionmarkcorales/",
       "github": "",
       "twitter": "https://twitter.com/dionmc_",
       "facebook": "https://www.facebook.com/dionmark.corales",
       "instagram": "https://www.instagram.com/dionmc_/",
-      "artPortfolio": "https://artbymark.pages.dev/"
-
+      "artPortfolio": "https://artbymark.pages.dev/",
+      "education": [
+            {
+                  "id": "e0",
+                  "level": "Bachelor of Science in Information Technology",
+                  "school": "Nueva Vizcaya State University - Bayombong Campus",
+                  "yearGraduated": "2026 (Expected)"
+            },
+            {
+                  "id": "e1",
+                  "level": "Senior High School",
+                  "school": "Saint Mary's University - Bayombong",
+                  "track": "Arts and Design Track",
+                  "yearGraduated": 2022
+            },
+            {
+                  "id": "e2",
+                  "level": "Junior High School",
+                  "school": "Aldersgate College - Solano",
+                  "yearGraduated": "2020"
+            }
+      ],
+      "hobby": [
+            "Digital Art",
+            "Traditional Art",
+            "Gaming",
+            "Music"
+      ]
 }

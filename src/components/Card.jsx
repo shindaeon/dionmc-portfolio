@@ -2,7 +2,7 @@ import Offcanvas from "./Offcanvas";
 function Card({ title, description, offID, year, imgSrc, imgAlt, stack, link, repo }) {
   return (
     <>
-      <div className="card border border-primary bg-dark p-2 my-1">
+      <div className="card animate__delay-3s animate__bounceIn border border-primary bg-dark p-2 my-1">
         <img
           src={imgSrc}
           alt={imgAlt}
@@ -15,7 +15,7 @@ function Card({ title, description, offID, year, imgSrc, imgAlt, stack, link, re
           {description}
         </p>
         <button
-          className="btn btn-primary"
+          className="btn btn-secondary"
           data-bs-toggle="offcanvas"
           data-bs-target={`#${offID}`}
           aria-controls={offID}

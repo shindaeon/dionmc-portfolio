@@ -33,6 +33,7 @@ $primary: map.get($primary-shades, "500");
 $secondary: map.get($secondary-shades, "500");
 
 //custom button
+
 $btn-border-radius: 0rem;
 $btn-link-color: $secondary;
 $primary2: map.get($primary-shades, "300");
@@ -42,7 +43,6 @@ $btn-outline-primary-border: $primary2;
 $btn-outline-primary-hover-bg: $primary2-hv; 
 $btn-outline-primary-hover-color: $light; 
 $btn-outline-primary-hover-border: $primary2-hv;
-
 $border-radius: 0;
 $border-radius-sm: 0;
 $border-radius-lg: 0;
