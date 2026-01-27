@@ -16,7 +16,7 @@ export default function Offcanvas({
     <div className="d-block mt-3">
       <h5 className="text-secondary">Tech Stack:</h5>
       {stack.map((tech, index) => (
-        <Pills key={index} data={tech} />
+        <Pills key={index} data={tech.name} iconPng={tech.icon} />
       ))}
     </div>
   ) : null;

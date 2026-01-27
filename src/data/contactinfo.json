@@ -1,42 +1,63 @@
 {
       "name": "Dion Mark N. Corales",
-      "openToWork": true,
+      "openToWork": false,
       "resume": null,
       "bday": "12-10-2003",
-      "email": "dmcorales.prsn@gmail.com",
       "location": "Nueva Vizcaya, Philippines",
       "basedin": "Nueva Vizcaya, Philippines",
-      "linkedin": "https://www.linkedin.com/in/dionmarkcorales/",
-      "github": "",
-      "twitter": "https://twitter.com/dionmc_",
-      "facebook": "https://www.facebook.com/dionmark.corales",
-      "instagram": "https://www.instagram.com/dionmc_/",
-      "artPortfolio": "https://artbymark.pages.dev/",
+      "contact_socials": {
+            "email": "dmcorales.prsn@gmail.com",
+            "linkedin": "https://www.linkedin.com/in/shindaeon",
+            "github": "https://github.com/shindaeon",
+            "twitter": "https://x.com/tlseodjs",
+            "facebook": "https://www.facebook.com/tlseodjs/",
+            "instagram": "https://www.instagram.com/tlseodjs/",
+            "artPortfolio": "https://artbymark.pages.dev/"
+      },
       "education": [
             {
                   "id": "e0",
+                  "imgSrc": "/img/nvsu.png",
                   "level": "Bachelor of Science in Information Technology",
-                  "school": "Nueva Vizcaya State University - Bayombong Campus",
+                  "school": "Nueva Vizcaya State University",
+                  "address": "Bayombong, Nueva Vizcaya",
+                  "track": "Specialization in Web and Mobile Application Development",
                   "yearGraduated": "2026 (Expected)"
             },
             {
                   "id": "e1",
+                  "imgSrc": "/img/smu.png",
                   "level": "Senior High School",
-                  "school": "Saint Mary's University - Bayombong",
+                  "school": "Saint Mary's University",
+                  "address": "Bayombong, Nueva Vizcaya",
                   "track": "Arts and Design Track",
                   "yearGraduated": 2022
             },
             {
                   "id": "e2",
+                  "imgSrc": "/img/ac.png",
                   "level": "Junior High School",
-                  "school": "Aldersgate College - Solano",
-                  "yearGraduated": "2020"
+                  "school": "Aldersgate College",
+                  "address": "Solano, Nueva Vizcaya",
+                  "yearGraduated": 2020
             }
       ],
-      "hobby": [
-            "Digital Art",
-            "Traditional Art",
-            "Gaming",
-            "Music"
+      "hobbies": [
+            {
+                  "name": "Digital Art",
+                  "iconClass": "hn-pencil-solid"
+            },
+            {
+                  "name": "Traditional Art",
+                  "iconClass": "hn-pen-solid"
+            },
+            {
+                  "name": "Gaming",
+                  "iconClass": "hn-gaming"
+            },
+            {
+                  "name": "Music",
+                  "iconClass": "hn-music-solid"
+            }
       ]
 }

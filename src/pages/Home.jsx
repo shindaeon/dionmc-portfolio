@@ -1,13 +1,27 @@
 import { NavLink } from "react-router-dom";
 import Card from "../components/Card.jsx";
 import worksData from "../data/works.json";
-import { email, github, linkedin } from "../data/contactinfo.json";
+import { openToWork, contact_socials } from "../data/contactinfo.json";
 import Pills from "../components/Pills.jsx";
 function Home() {
-  const techSkills = worksData.map((work) => work.stack).flat();
-  const uniqueSkills = [...new Set(techSkills)];
-  const skillPills = uniqueSkills.map((skill, index) => (
-    <Pills key={index} data={skill} />
+  // collect all tech objects from works, flatten to single array
+  const techSkills = worksData.flatMap((work) =>
+    work.stack.map((tech) => ({ name: tech.name, icon: tech.icon })),
+  );
+
+  // deduplicate by tech name while preserving first-seen order
+  const uniqueMap = new Map();
+  techSkills.forEach((t) => {
+    if (!uniqueMap.has(t.name)) uniqueMap.set(t.name, t);
+  });
+
+  // create a sorted array of unique skills
+  const uniqueSkills = Array.from(uniqueMap.values()).sort((a, b) =>
+    a.name.localeCompare(b.name, undefined, { sensitivity: "base" }),
+  );
+
+  const skillPills = uniqueSkills.map((skill) => (
+    <Pills key={skill.name} data={skill.name} iconPng={skill.icon} />
   ));
 
   const featuredWorks = worksData
@@ -91,26 +105,26 @@ function Home() {
           <i className="hn hn-comments-solid me-2"></i>Get in Touch
         </h3>
         <p className="mb-3">
-          I'm currently open to new opportunities and collaborations. Feel free
+          I'm {openToWork ? "currently open" : "not currently open"} to new opportunities and collaborations. Feel free
           to reach out to me via email or through my social media channels.
         </p>
         <div className="d-flex justify-content-center">
           {contactButton({
             iconClass: "hn-envelope-solid",
-            text: "Email Me",
-            href: `mailto:${email}`,
+            text: "E-mail",
+            href: `mailto:${contact_socials.email}`,
             btnColorClass: "btn-secondary",
           })}
           {contactButton({
             iconClass: "hn-github",
             text: "GitHub",
-            href: github,
+            href: contact_socials.github,
             btnColorClass: "btn-primary",
           })}
           {contactButton({
             iconClass: "hn-linkedin",
             text: "LinkedIn",
-            href: linkedin,
+            href: contact_socials.linkedin,
             btnColorClass: "btn-light",
           })}
         </div>
