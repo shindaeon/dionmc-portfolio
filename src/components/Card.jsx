@@ -2,7 +2,7 @@ import Offcanvas from "./Offcanvas";
 export default function Card({ title, description, offID, year, imgSrc, imgAlt, stack, link, repo }) {
   return (
     <>
-      <div className="border border-primary bg-dark p-2 my-1">
+      <div className="card border border-primary bg-dark p-2 my-1">
         <img
           src={imgSrc}
           alt={imgAlt}
