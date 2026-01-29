@@ -11,13 +11,13 @@ export default function HorizCard({
   return (
     <>
       <div className="card border border-primary bg-dark text-light p-2 mb-1">
-        <div className="d-flex flex-row align-items-center gap-2">
+        <div className="d-flex flex-sm-row flex-column align-items-center gap-2">
           {imgSrc ? (
             <div className="d-block">
               <img
                 src={imgSrc}
                 alt={title}
-                className="me-2"
+                className="me-0 me-sm-2 mb-2 mb-sm-0"
                 width={128}
                 height={128}
               />

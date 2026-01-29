@@ -43,7 +43,7 @@ button.btn i.hn, a.btn i.hn {
   font-size: 1.25rem;
 }
 
-button.btn, a.btn, .adjBtn {
+button.btn, a.btn{
   display: flex;
   align-items: center;
   justify-content: center;
@@ -75,7 +75,7 @@ th {
 .navlink {
   text-decoration: none;
   color: #2ad2c9;
-  padding: 1.5rem;
+  padding: 1.25rem;
   transition: color .18s ease, opacity .18s ease;
 }
 

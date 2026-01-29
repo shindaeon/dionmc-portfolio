@@ -29,7 +29,7 @@ export default function Works() {
                     description={work.description}
                     offID={work.id}
                     year={work.year}
-                    imgSrc={`https://picsum.photos/300/200?random=${work.id}`}
+                    imgSrc={work.imgSrc}
                     imgAlt={work.imgAlt}
                     stack={work.stack}
                     link={work.link}

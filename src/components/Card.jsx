@@ -1,13 +1,33 @@
 import Offcanvas from "./Offcanvas";
-export default function Card({ title, description, offID, year, imgSrc, imgAlt, stack, link, repo }) {
+export default function Card({
+  title,
+  description,
+  offID,
+  year,
+  imgSrc,
+  imgAlt,
+  stack,
+  link,
+  repo,
+}) {
+  // imgSrc = null;
+  const ImgAsset =
+    imgSrc ? (
+      <img
+        src={imgSrc}
+        alt={imgAlt}
+        className="img-fluid mb-3"
+        height={300}
+      />
+    ) : (
+      <div className="text-bg-secondary d-flex align-items-center justify-content-center img-fluid" style={{ height: 300 }}>
+        No Image Available
+      </div>
+    );
   return (
     <>
       <div className="card border border-primary bg-dark p-2 my-1">
-        <img
-          src={imgSrc}
-          alt={imgAlt}
-          className="img-fluid mb-3"
-        />
+        {ImgAsset}
         <h2 className="text-secondary text-truncate" style={{ width: "99%" }}>
           {title}
         </h2>
@@ -29,14 +49,12 @@ export default function Card({ title, description, offID, year, imgSrc, imgAlt, 
         title={title}
         imgAlt={imgAlt}
         imgSrc={imgSrc}
-        year={ year }
-        description={ description }
-        stack={ stack }
-        link={ link }
-        repo={ repo }
-      >
-      </Offcanvas>
+        year={year}
+        description={description}
+        stack={stack}
+        link={link}
+        repo={repo}
+      ></Offcanvas>
     </>
   );
 }
-

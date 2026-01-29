@@ -3,6 +3,7 @@
             "id": "p0",
             "featured": false,
             "title": "Portfolio Website (this)",
+            "imgSrc": null,
             "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi volutpat nulla sed nisi tristique ultricies. Vivamus non pellentesque nulla, id gravida tellus. Maecenas mattis in enim ut condimentum. Fusce elementum nisi in dui gravida sodales. Proin mauris augue, fermentum sed tortor ac, maximus semper eros. Cras nisl est, tincidunt ac rhoncus at, vestibulum ac nisl. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Praesent commodo dui ut metus egestas accumsan. Praesent quis purus pretium erat rhoncus dignissim a non ipsum. Quisque maximus nulla quis ipsum fringilla fermentum. Nulla ex tortor, mattis id erat a, tincidunt mattis enim.",
             "stack": [
                   {
@@ -47,6 +48,7 @@
             "id": "p1",
             "featured": true,
             "title": "SAFTS",
+            "imgSrc": "/img/works/safts.webp",
             "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi volutpat nulla sed nisi tristique ultricies. Vivamus non pellentesque nulla, id gravida tellus. Maecenas mattis in enim ut condimentum. Fusce elementum nisi in dui gravida sodales. Proin mauris augue, fermentum sed tortor ac, maximus semper eros. Cras nisl est, tincidunt ac rhoncus at, vestibulum ac nisl. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Praesent commodo dui ut metus egestas accumsan. Praesent quis purus pretium erat rhoncus dignissim a non ipsum. Quisque maximus nulla quis ipsum fringilla fermentum. Nulla ex tortor, mattis id erat a, tincidunt mattis enim.",
             "stack": [
                   {
@@ -99,6 +101,7 @@
             "id": "p2",
             "featured": true,
             "title": "MARK-Folio (Art by MARK)",
+            "imgSrc": "/img/works/markfolio.webp",
             "description": "My art brand portfolio website showcasing my works and skills in the arts and design industry.",
             "stack": [
                   {
@@ -139,6 +142,7 @@
             "id": "p3",
             "featured": false,
             "title": "Buzcaya (Project Leo)",
+            "imgSrc": "/img/works/buzcaya.webp",
             "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse id malesuada ex. Aenean erat odio, mattis aliquam imperdiet sit amet, cursus eu magna. Curabitur nec sodales ipsum. Maecenas iaculis libero id tempus ultricies. Mauris a nulla quis nisi imperdiet bibendum sit amet sed eros. Nunc ante neque, fringilla quis tincidunt non, pulvinar et sem. Sed dui odio, blandit a arcu eget, rhoncus sagittis odio. Aenean pellentesque nisi mauris, quis suscipit eros interdum nec. Integer dapibus urna eget tellus faucibus, in elementum velit iaculis. Phasellus facilisis in justo eget consectetur. Aliquam erat volutpat.",
             "stack": [
                   {
@@ -179,6 +183,7 @@
             "id": "p4",
             "featured": true,
             "title": "FastLane",
+            "imgSrc": "/img/works/fastlane.webp",
             "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam erat dolor, consectetur faucibus eleifend vel, imperdiet ut odio. Pellentesque a congue mauris, nec ultricies orci. Sed feugiat turpis eget mattis lacinia. Curabitur eu felis eu massa malesuada bibendum in eget dui. Nulla facilisis erat turpis, sit amet fringilla diam dapibus at. Maecenas diam tellus, fringilla et ultricies a, mollis sit amet augue. Donec a ante turpis. Sed laoreet nisl vitae ex imperdiet ullamcorper.",
             "stack": [
                   {
@@ -219,6 +224,7 @@
             "id": "p5",
             "featured": false,
             "title": "NVSU CBE Website",
+            "imgSrc": "/img/works/cbe.webp",
             "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris pharetra ex odio, in gravida lacus condimentum eget. Vestibulum enim ante, pellentesque eu faucibus et, sollicitudin sit amet leo. Nullam tristique massa ornare lacus sagittis, consequat pellentesque tortor mattis. In orci urna, tincidunt ut lorem in, vestibulum maximus nulla. Quisque dapibus lorem dolor, in dapibus neque auctor non. In lobortis lectus quis lacus finibus, sit amet maximus sapien cursus. Sed velit enim, rhoncus vitae mi id, luctus volutpat mi. Phasellus rhoncus neque risus, vel iaculis est ultrices a. Sed aliquam, augue eget facilisis tincidunt, velit urna blandit eros, sit amet venenatis diam sapien sed lectus. Sed blandit sed ante eget eleifend.",
             "stack": [
                   {
