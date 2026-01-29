@@ -52,22 +52,6 @@ function Home() {
       </div>
     ));
 
-  const contactButton = ({ iconClass, text, href, btnColorClass }) => {
-    return (
-      <div className="col d-flex flex-column">
-        <a
-          href={href}
-          target="_blank"
-          className={`btn ${btnColorClass} mx-2 mb-1`}
-          rel="noopener noreferrer"
-        >
-          <i className={`hn ${iconClass} me-2 mb-2`}></i>
-          {text}
-        </a>
-      </div>
-    );
-  };
-
   return (
     <>
       <A_BlockyDown>
@@ -85,7 +69,7 @@ function Home() {
             <br />
             based in Nueva Vizcaya, Philippines
           </p>
-          <NavLink to="/about">
+          <NavLink to="/about" className="text-decoration-none">
             <button className="btn btn-secondary btn-lg">
               <i className="hn hn-info-circle-solid me-2"></i>More Info
             </button>
@@ -124,31 +108,23 @@ function Home() {
             opportunities and collaborations. Feel free to reach out to me via
             email or through my social media channels.
           </p>
-          <div className="d-flex justify-content-center">
-            <A_BlockyPop delay={0.1}>
-              {contactButton({
-                iconClass: "hn-envelope-solid",
-                text: "E-mail",
-                href: `mailto:${contact_socials.email}`,
-                btnColorClass: "btn-secondary",
-              })}
-            </A_BlockyPop>
-            <A_BlockyPop delay={0.2}>
-              {contactButton({
-                iconClass: "hn-github",
-                text: "GitHub",
-                href: contact_socials.github,
-                btnColorClass: "btn-primary",
-              })}
-            </A_BlockyPop>
-            <A_BlockyPop delay={0.3}>
-              {contactButton({
-                iconClass: "hn-linkedin",
-                text: "LinkedIn",
-                href: contact_socials.linkedin,
-                btnColorClass: "btn-light",
-              })}
-            </A_BlockyPop>
+          <div className="d-flex flex-column flex-md-row justify-content-center">
+            {contact_socials
+              .filter((s) => s.name === "E-mail" || s.name === "LinkedIn")
+              .map((s, index) => (
+                <A_BlockyPop key={s.name} delay={(index + 1) * 0.1}>
+                  <a
+                    href={s.href}
+                    className={`btn ${
+                      s.name === "E-mail" ? "btn-secondary" : "btn-light"
+                    } mx-2 mb-1 adjBtn`}
+                    target="_blank"
+                  >
+                    <i className={`hn ${s.iconClass} me-2`}></i>
+                    {s.name}
+                  </a>
+                </A_BlockyPop>
+              ))}
           </div>
         </section>
       </A_BlockyDown>

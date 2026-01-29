@@ -5,15 +5,38 @@
       "bday": "12-10-2003",
       "location": "Nueva Vizcaya, Philippines",
       "basedin": "Nueva Vizcaya, Philippines",
-      "contact_socials": {
-            "email": "dmcorales.prsn@gmail.com",
-            "linkedin": "https://www.linkedin.com/in/shindaeon",
-            "github": "https://github.com/shindaeon",
-            "twitter": "https://x.com/tlseodjs",
-            "facebook": "https://www.facebook.com/tlseodjs/",
-            "instagram": "https://www.instagram.com/tlseodjs/",
-            "artPortfolio": "https://artbymark.pages.dev/"
-      },
+      "contact_socials": [
+            {
+                  "name": "E-mail",
+                  "href": "mailto:dmcorales.prsn@gmail.com",
+                  "iconClass": "hn-envelope-solid"
+            },
+            {
+                  "name": "Github",
+                  "href": "https://github.com/shindaeon",
+                  "iconClass": "hn-github"
+            },
+            {
+                  "name": "LinkedIn",
+                  "href": "https://www.linkedin.com/in/shindaeon",
+                  "iconClass": "hn-linkedin"
+            },
+            {
+                  "name": "Facebook",
+                  "href": "https://www.facebook.com/tlseodjs/",
+                  "iconClass": "hn-facebook-round"
+            },
+            {
+                  "name": "Instagram",
+                  "href": "https://www.instagram.com/tlseodjs/",
+                  "iconClass": "hn-instagram"
+            },
+            {
+                  "name": "Twitter/X",
+                  "href": "https://x.com/tlseodjs",
+                  "iconClass": "hn-twitter"
+            }
+      ],
       "education": [
             {
                   "id": "e0",

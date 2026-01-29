@@ -27,21 +27,27 @@
   font-display: swap;
 }
 
-.hn {
-  vertical-align: middle;
-  font-size: 1.5rem;
-}
-
 /* Headings use the primary heading font (Tiny5) */
 h1,
 h2,
 h3,
 h4,
 h5,
-h6 {
+h6, h1 span, h2 span, h3 span, h4 span, h5 span, h6 span {
   font-family: 'Tiny5', sans-serif;
   margin: 0;
   text-transform: uppercase;
+}
+
+button.btn i.hn, a.btn i.hn {
+  font-size: 1.25rem;
+}
+
+button.btn, a.btn, .adjBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
 }
 
 p,
@@ -89,11 +95,6 @@ th {
 .navlink:hover::after {
   opacity: 1;
 }
-
-.hn {
-  font-size: 1.5rem;
-}
-
 
 footer {
   background-color: #0b0a29;
