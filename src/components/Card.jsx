@@ -5,7 +5,6 @@ export default function Card({
   offID,
   year,
   imgSrc,
-  imgAlt,
   stack,
   link,
   repo,
@@ -15,7 +14,7 @@ export default function Card({
     imgSrc ? (
       <img
         src={imgSrc}
-        alt={imgAlt}
+        alt={title}
         className="img-fluid mb-3"
         height={300}
       />
@@ -47,7 +46,7 @@ export default function Card({
         offID={offID}
         ariaLabelID={`${offID}Label`}
         title={title}
-        imgAlt={imgAlt}
+        imgAlt={title}
         imgSrc={imgSrc}
         year={year}
         description={description}

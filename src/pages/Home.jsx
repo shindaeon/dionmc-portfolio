@@ -57,11 +57,11 @@ function Home() {
       <A_BlockyDown>
         <header className="mb-4 justify-content-center text-center d-flex flex-column align-items-center pt-4">
           <img
-            src="https://picsum.photos/200"
+            src="/img/header.webp"
             alt="Dion Portrait"
             className="img-fluid mb-4"
-            width={200}
-            height={200}
+            width={300}
+            height={300}
           />
           <h1 className="mb-3 text-secondary">Dion Mark N. Corales</h1>
           <p className="lead mb-4">
