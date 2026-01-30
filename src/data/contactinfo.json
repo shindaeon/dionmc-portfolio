@@ -40,7 +40,7 @@
       "education": [
             {
                   "id": "e0",
-                  "imgSrc": "/img/nvsu.png",
+                  "imgSrc": "/img/nvsu.webp",
                   "level": "Bachelor of Science in Information Technology",
                   "school": "Nueva Vizcaya State University",
                   "address": "Bayombong, Nueva Vizcaya",
@@ -49,7 +49,7 @@
             },
             {
                   "id": "e1",
-                  "imgSrc": "/img/smu.png",
+                  "imgSrc": "/img/smu.webp",
                   "level": "Senior High School",
                   "school": "Saint Mary's University",
                   "address": "Bayombong, Nueva Vizcaya",
@@ -58,7 +58,7 @@
             },
             {
                   "id": "e2",
-                  "imgSrc": "/img/ac.png",
+                  "imgSrc": "/img/ac.webp",
                   "level": "Junior High School",
                   "school": "Aldersgate College",
                   "address": "Solano, Nueva Vizcaya",

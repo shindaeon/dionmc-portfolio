@@ -62,6 +62,9 @@ function Home() {
             className="img-fluid mb-4"
             width={300}
             height={300}
+            fetchPriority="high"
+            loading="eager"
+            crossOrigin="anonymous"
           />
           <h1 className="mb-3 text-secondary">Dion Mark N. Corales</h1>
           <p className="lead mb-4">
@@ -71,7 +74,7 @@ function Home() {
           </p>
           <NavLink to="/about" className="text-decoration-none">
             <button className="btn btn-secondary btn-lg">
-              <i className="hn hn-info-circle-solid me-2"></i>More Info
+              <i className="hn hn-info-circle-solid me-2"></i>About Me
             </button>
           </NavLink>
         </header>

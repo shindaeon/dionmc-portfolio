@@ -3,8 +3,8 @@
             "id": "p0",
             "featured": false,
             "title": "Portfolio Website (this)",
-            "imgSrc": null,
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi volutpat nulla sed nisi tristique ultricies. Vivamus non pellentesque nulla, id gravida tellus. Maecenas mattis in enim ut condimentum. Fusce elementum nisi in dui gravida sodales. Proin mauris augue, fermentum sed tortor ac, maximus semper eros. Cras nisl est, tincidunt ac rhoncus at, vestibulum ac nisl. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Praesent commodo dui ut metus egestas accumsan. Praesent quis purus pretium erat rhoncus dignissim a non ipsum. Quisque maximus nulla quis ipsum fringilla fermentum. Nulla ex tortor, mattis id erat a, tincidunt mattis enim.",
+            "imgSrc": "/img/works/dmcfolio.webp",
+            "description": "My personal portfolio website to showcase my works, skills, and experiences as a web developer and designer. This is the time where i learned React.js, Vite, and Motion, where I maximized component reusability and optimized performance for a smooth user experience. I also learned to comply with Lighthouse standards for accessibility, SEO, best practices, and performance.",
             "stack": [
                   {
                         "name": "React.js",
@@ -49,7 +49,7 @@
             "featured": true,
             "title": "SAFTS",
             "imgSrc": "/img/works/safts.webp",
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi volutpat nulla sed nisi tristique ultricies. Vivamus non pellentesque nulla, id gravida tellus. Maecenas mattis in enim ut condimentum. Fusce elementum nisi in dui gravida sodales. Proin mauris augue, fermentum sed tortor ac, maximus semper eros. Cras nisl est, tincidunt ac rhoncus at, vestibulum ac nisl. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Praesent commodo dui ut metus egestas accumsan. Praesent quis purus pretium erat rhoncus dignissim a non ipsum. Quisque maximus nulla quis ipsum fringilla fermentum. Nulla ex tortor, mattis id erat a, tincidunt mattis enim.",
+            "description": "A comprehensive full-stack web application designed to streamline and manage various academic operations efficiently. This allows students and faculty members to record and view attendance records and export reports, track faculty availability, and receive offline notifications through SMS integration. Admins can manage users, SMS announcement requests, and generate reports.",
             "stack": [
                   {
                         "name": "PHP",
@@ -102,7 +102,7 @@
             "featured": true,
             "title": "MARK-Folio (Art by MARK)",
             "imgSrc": "/img/works/markfolio.webp",
-            "description": "My art brand portfolio website showcasing my works and skills in the arts and design industry.",
+            "description": "My art brand portfolio website showcasing my works and skills in the arts and design industry. I used vanilla stack to enhance my skills in front-end web development.",
             "stack": [
                   {
                         "name": "JavaScript",
@@ -143,7 +143,7 @@
             "featured": false,
             "title": "Buzcaya (Project Leo)",
             "imgSrc": "/img/works/buzcaya.webp",
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse id malesuada ex. Aenean erat odio, mattis aliquam imperdiet sit amet, cursus eu magna. Curabitur nec sodales ipsum. Maecenas iaculis libero id tempus ultricies. Mauris a nulla quis nisi imperdiet bibendum sit amet sed eros. Nunc ante neque, fringilla quis tincidunt non, pulvinar et sem. Sed dui odio, blandit a arcu eget, rhoncus sagittis odio. Aenean pellentesque nisi mauris, quis suscipit eros interdum nec. Integer dapibus urna eget tellus faucibus, in elementum velit iaculis. Phasellus facilisis in justo eget consectetur. Aliquam erat volutpat.",
+            "description": "A centralized bus finder web application that allows users to search for bus with their prefered destination. It features a user-friendly interface where users can easily find destinations and book tickets online. Bus Terminals can set up destinations, fare, and departing schedule. The application aims to simplify the bus booking process and enhance the overall travel experience for users. This project was made for academic purposes with a focus to solve current day problems around Nueva Vizcaya, and is now open-source for anyone to contribute and improve.",
             "stack": [
                   {
                         "name": "PHP",
@@ -184,7 +184,7 @@
             "featured": true,
             "title": "FastLane",
             "imgSrc": "/img/works/fastlane.webp",
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam erat dolor, consectetur faucibus eleifend vel, imperdiet ut odio. Pellentesque a congue mauris, nec ultricies orci. Sed feugiat turpis eget mattis lacinia. Curabitur eu felis eu massa malesuada bibendum in eget dui. Nulla facilisis erat turpis, sit amet fringilla diam dapibus at. Maecenas diam tellus, fringilla et ultricies a, mollis sit amet augue. Donec a ante turpis. Sed laoreet nisl vitae ex imperdiet ullamcorper.",
+            "description": "A Web Kiosk Application for Cafeterias and Food Establishments that efficiently manages orders. This application streamlines the ordering process by allowing customers to browse the menu, reserve seats, and place orders, reducing wait times and improving overall customer experience. The system also provides real-time order tracking, order and seat management for cafeteria staff, enhancing operational efficiency. This is the first project where I handled back-end for the first time, and the project was made for academic purposes with a focus to solve current problems around the community. FastLane is also open-source for anyone to contribute and improve.",
             "stack": [
                   {
                         "name": "JavaScript",
@@ -225,7 +225,7 @@
             "featured": false,
             "title": "NVSU CBE Website",
             "imgSrc": "/img/works/cbe.webp",
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris pharetra ex odio, in gravida lacus condimentum eget. Vestibulum enim ante, pellentesque eu faucibus et, sollicitudin sit amet leo. Nullam tristique massa ornare lacus sagittis, consequat pellentesque tortor mattis. In orci urna, tincidunt ut lorem in, vestibulum maximus nulla. Quisque dapibus lorem dolor, in dapibus neque auctor non. In lobortis lectus quis lacus finibus, sit amet maximus sapien cursus. Sed velit enim, rhoncus vitae mi id, luctus volutpat mi. Phasellus rhoncus neque risus, vel iaculis est ultrices a. Sed aliquam, augue eget facilisis tincidunt, velit urna blandit eros, sit amet venenatis diam sapien sed lectus. Sed blandit sed ante eget eleifend.",
+            "description": "An academic project to create a website for CBE under Nueva Vizcaya State University. This project helped me enhance my skills in front-end web design and development using vanilla technologies.",
             "stack": [
                   {
                         "name": "HTML",

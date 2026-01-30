@@ -37,17 +37,17 @@ export default function Offcanvas({
     <>
       <div
         className="offcanvas offcanvas-start bg-dark"
-        tabindex="-1"
+        tabIndex="-1"
         id={offID}
         aria-labelledby={ariaLabelID}
       >
-        <div class="offcanvas-header text-secondary">
-          <h2 class="offcanvas-title" id={ariaLabelID}>
+        <div className="offcanvas-header text-secondary">
+          <h2 className="offcanvas-title" id={ariaLabelID}>
             {title}
           </h2>
           <button
             type="button"
-            class="btn-close btn-close-white"
+            className="btn-close btn-close-white"
             data-bs-dismiss="offcanvas"
             aria-label="Close"
           ></button>
